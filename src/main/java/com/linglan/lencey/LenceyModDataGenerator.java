@@ -11,40 +11,30 @@ import com.linglan.lencey.datagen.ModRecipesProvider;
 import com.linglan.lencey.datagen.sounds.ModSoundsProvider;
 import com.linglan.lencey.datagen.tags.ModBlockTagsProvider;
 import com.linglan.lencey.datagen.tags.ModItemTagsProvider;
-import net.minecraft.core.RegistrySetBuilder;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.data.loot.LootTableProvider;
-import net.minecraft.data.recipes.RecipeProvider;
-import net.minecraft.resources.ResourceKey;
-import net.minecraft.world.level.storage.loot.LootTable;
 import net.minecraft.world.level.storage.loot.parameters.LootContextParamSets;
 import net.neoforged.bus.api.SubscribeEvent;
 import net.neoforged.fml.common.EventBusSubscriber;
 import net.neoforged.neoforge.data.event.GatherDataEvent;
-
-import java.util.List;
-import java.util.Set;
+import net.neoforged.neoforge.data.event.GatherDataRegistryEntriesEvent;
 
 @EventBusSubscriber(modid = LenceyMod.MOD_ID)
 public class LenceyModDataGenerator {
+    // Datapack registry entries are gathered before GatherDataEvent and NeoForge resolves the
+    // world/reloadable layer itself: JUKEBOX_SONG is a world registry, RECIPE and LOOT_TABLE are reloadable.
+    @SubscribeEvent
+    public static void gatherRegistryEntries(GatherDataRegistryEntriesEvent event) {
+        event.add(Registries.JUKEBOX_SONG, ModJukeboxSongsProvider::bootstrap)
+                .recipe(ModRecipesProvider::new)
+                .lootTable(new LootTableProvider.SubProviderEntry(
+                        ModBlockLootTablesProvider::new,
+                        LootContextParamSets.BLOCK
+                ));
+    }
+
     @SubscribeEvent
     public static void gatherData(GatherDataEvent.Client event) {
-        // JUKEBOX_SONG is in vanilla's WORLD_BUILDER, so it must be registered as a world registry
-        event.createWorldRegistryObjects(new RegistrySetBuilder()
-                .add(Registries.JUKEBOX_SONG, ModJukeboxSongsProvider::bootstrap)
-        );
-
-        event.createReloadableRegistryObjects(new RegistrySetBuilder()
-                .add(RecipeProvider.asBootstrap(ModRecipesProvider::new))
-                .add(Registries.LOOT_TABLE, new LootTableProvider(
-                        Set.<ResourceKey<LootTable>>of(),
-                        List.of(new LootTableProvider.SubProviderEntry(
-                                ModBlockLootTablesProvider::new,
-                                LootContextParamSets.BLOCK
-                        ))
-                ))
-        );
-
         event.createProvider(ModBlockTagsProvider::new);
         event.createProvider(ModItemTagsProvider::new);
         event.createProvider(ModEnUsLangProvider::new);
