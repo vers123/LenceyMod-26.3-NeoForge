@@ -22,5 +22,11 @@ public class ModJaJpLangProvider extends LanguageProvider {
         // 6th Anniversary Theme Song
         add(ModItems.MUSIC_DISC_A_LETTER_FROM_THE_WIND_JA.get(), "風の思い出");
         add("jukebox_song.lencey_mod.a_letter_from_the_wind_ja", "風の思い出");
+
+        // Honkai Star Rail
+        add("itemGroup.honkai_star_rail", "崩壊：スターレイル");
+
+        // Zenless Zone Zero
+        add("itemGroup.zenless_zone_zero", "ゼンレスゾーンゼロ");
     }
 }

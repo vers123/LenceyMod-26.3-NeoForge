@@ -27,6 +27,15 @@ public class ModJukeboxSongs {
     public static final ResourceKey<JukeboxSong> A_LETTER_FROM_THE_WIND_JA = createKey("a_letter_from_the_wind_ja");
     public static final ResourceKey<JukeboxSong> A_LETTER_FROM_THE_WIND_KO = createKey("a_letter_from_the_wind_ko");
 
+    // Honkai Star Rail
+    public static final ResourceKey<JukeboxSong> WHITE_NIGHT_ZH = createKey("white_night_zh");
+    public static final ResourceKey<JukeboxSong> WHITE_NIGHT_EN = createKey("white_night_en");
+    public static final ResourceKey<JukeboxSong> WHITE_NIGHT_JA = createKey("white_night_ja");
+    public static final ResourceKey<JukeboxSong> WHITE_NIGHT_KO = createKey("white_night_ko");
+
+    // Zenless Zone Zero
+    public static final ResourceKey<JukeboxSong> COME_ALIVE = createKey("come_alive");
+
     private static ResourceKey<JukeboxSong> createKey(String name) {
         return ResourceKey.create(Registries.JUKEBOX_SONG, Identifier.fromNamespaceAndPath(LenceyMod.MOD_ID, name));
     }

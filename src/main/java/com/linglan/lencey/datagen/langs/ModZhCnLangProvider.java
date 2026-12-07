@@ -39,6 +39,29 @@ public class ModZhCnLangProvider extends LanguageProvider {
         // 6th Anniversary Theme Song
         add(ModItems.MUSIC_DISC_A_LETTER_FROM_THE_WIND_ZH.get(), "《风的来信》");
         add("jukebox_song.lencey_mod.a_letter_from_the_wind_zh", "《风的来信》");
+
+        // Honkai Star Rail
+        add("itemGroup.honkai_star_rail", "崩坏：星穹铁道");
+
+        add(ModItems.HONKAI_STAR_RAIL_ICON.get(), "崩坏：星穹铁道图标");
+        add(ModBlocks.HONKAI_STAR_RAIL_ICON_BLOCK.get(), "崩坏：星穹铁道图标方块");
+
+        add(ModItems.MUSIC_DISC_DISK.get(), "唱片");
+
+        // 2nd Anniversary Theme Song
+        add(ModItems.MUSIC_DISC_WHITE_NIGHT_ZH.get(), "《不眠之夜》");
+        add("jukebox_song.lencey_mod.white_night_zh", "《不眠之夜》");
+
+        // Zenless Zone Zero
+        add("itemGroup.zenless_zone_zero", "《绝区零》");
+
+        add(ModItems.RANDOM_PLAY.get(), "录像带");
+
+        add(ModItems.ZENLESS_ZONE_ZERO_ICON.get(), "《绝区零》图标");
+        add(ModBlocks.ZENLESS_ZONE_ZERO_ICON_BLOCK.get(), "《绝区零》图标方块");
+
+        add(ModItems.MUSIC_DISC_COME_ALIVE.get(), "《覆灭重生》");
+        add("jukebox_song.lencey_mod.come_alive", "《覆灭重生》");
     }
 }
 

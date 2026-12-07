@@ -17,9 +17,15 @@ public class ModBlockTagsProvider extends BlockTagsProvider {
     @Override
     protected void addTags(HolderLookup.Provider registries) {
         tag(BlockTags.MINEABLE_WITH_PICKAXE)
-                .add(ModBlocks.LENCEY_BLOCK.key());
+                .add(ModBlocks.LENCEY_BLOCK.key())
+                .add(ModBlocks.GENSHIN_IMPACT_ICON_BLOCK.key())
+                .add(ModBlocks.HONKAI_STAR_RAIL_ICON_BLOCK.key())
+                .add(ModBlocks.ZENLESS_ZONE_ZERO_ICON_BLOCK.key());
 
         tag(BlockTags.NEEDS_IRON_TOOL)
-                .add(ModBlocks.LENCEY_BLOCK.key());
+                .add(ModBlocks.LENCEY_BLOCK.key())
+                .add(ModBlocks.GENSHIN_IMPACT_ICON_BLOCK.key())
+                .add(ModBlocks.HONKAI_STAR_RAIL_ICON_BLOCK.key())
+                .add(ModBlocks.ZENLESS_ZONE_ZERO_ICON_BLOCK.key());
     }
 }

@@ -25,6 +25,12 @@ public class ModRecipesProvider extends RecipeProvider {
 
         // Genshin Impact
         nineBlockStorageRecipes(RecipeCategory.MISC, ModItems.GENSHIN_IMPACT_ICON.get(), RecipeCategory.BUILDING_BLOCKS, ModBlocks.GENSHIN_IMPACT_ICON_BLOCK.get());
+
+        // Honkai Star Rail
+        nineBlockStorageRecipes(RecipeCategory.MISC, ModItems.HONKAI_STAR_RAIL_ICON.get(), RecipeCategory.BUILDING_BLOCKS, ModBlocks.HONKAI_STAR_RAIL_ICON_BLOCK.get());
+
+        // Zenless Zone Zero
+        nineBlockStorageRecipes(RecipeCategory.MISC, ModItems.ZENLESS_ZONE_ZERO_ICON.get(), RecipeCategory.BUILDING_BLOCKS, ModBlocks.ZENLESS_ZONE_ZERO_ICON_BLOCK.get());
     }
 
     @Override

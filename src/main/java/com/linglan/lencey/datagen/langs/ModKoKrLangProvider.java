@@ -18,5 +18,11 @@ public class ModKoKrLangProvider extends LanguageProvider {
         // 6th Anniversary Theme Song
         add(ModItems.MUSIC_DISC_A_LETTER_FROM_THE_WIND_KO.get(), "바람의 편지");
         add("jukebox_song.lencey_mod.a_letter_from_the_wind_ko", "바람의 편지");
+
+        // Honkai Star Rail
+        add("itemGroup.honkai_star_rail", "붕괴: 스타레일");
+
+        // Zenless Zone Zero
+        add("itemGroup.zenless_zone_zero", "젠레스 존 제로");
     }
 }

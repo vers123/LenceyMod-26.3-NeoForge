@@ -58,6 +58,36 @@ public class ModEnUsLangProvider extends LanguageProvider {
         add(ModItems.MUSIC_DISC_A_LETTER_FROM_THE_WIND_KO.get(), "바람의 편지");
         add("jukebox_song.lencey_mod.a_letter_from_the_wind_ko", "바람의 편지");
 
+        // Honkai Star Rail
+        add("itemGroup.honkai_star_rail", "Honkai Star Rail");
+
+        add(ModItems.HONKAI_STAR_RAIL_ICON.get(), "Honkai Star Rail Icon");
+        add(ModBlocks.HONKAI_STAR_RAIL_ICON_BLOCK.get(), "Honkai Star Rail Icon Block");
+
+        add(ModItems.MUSIC_DISC_DISK.get(), "Disk");
+
+        // 2nd Anniversary Theme Song
+        add(ModItems.MUSIC_DISC_WHITE_NIGHT_ZH.get(), "《不眠之夜》");
+        add("jukebox_song.lencey_mod.white_night_zh", "《不眠之夜》");
+        add(ModItems.MUSIC_DISC_WHITE_NIGHT_EN.get(), "White Night En");
+        add("jukebox_song.lencey_mod.white_night_en", "White Night");
+        add(ModItems.MUSIC_DISC_WHITE_NIGHT_JA.get(), "White Night Ja");
+        add("jukebox_song.lencey_mod.white_night_ja", "White Night");
+        add(ModItems.MUSIC_DISC_WHITE_NIGHT_KO.get(), "White Night Ko");
+        add("jukebox_song.lencey_mod.white_night_ko", "White Night");
+
+        // Zenless Zone Zero
+        add("itemGroup.zenless_zone_zero", "Zenless Zone Zero");
+
+        add(ModItems.ZENLESS_ZONE_ZERO_ICON.get(), "Zenless Zone Zero Icon");
+        add(ModBlocks.ZENLESS_ZONE_ZERO_ICON_BLOCK.get(), "Zenless Zone Zero Icon Block");
+
+        add(ModItems.RANDOM_PLAY.get(), "Random Play");
+
+        add(ModItems.MUSIC_DISC_COME_ALIVE.get(), "Come Alive");
+        add("jukebox_song.lencey_mod.come_alive", "Come Alive");
+
+
         // Config
         add("lencey_mod.configuration.title", "LenceyMod Configs");
         add("lencey_mod.configuration.section.lencey_mod.common.toml", "LenceyMod Configs");

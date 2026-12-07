@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/orientable",
+  "textures": {
+    "front": "lencey_mod:block/mihoyo/genshin/icon_block_front",
+    "side": "lencey_mod:block/mihoyo/genshin/icon_block_side",
+    "top": "lencey_mod:block/mihoyo/genshin/icon_block_top"
+  }
+}

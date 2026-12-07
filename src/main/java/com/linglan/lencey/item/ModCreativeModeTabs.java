@@ -51,6 +51,37 @@ public class ModCreativeModeTabs {
                 output.accept(ModItems.MUSIC_DISC_A_LETTER_FROM_THE_WIND_KO.get());
             }).build());
 
+    public static DeferredHolder<CreativeModeTab, CreativeModeTab> HONKAI_STAR_RAIL_TAB = CREATIVE_MODE_TABS.register("honkai_star_rail", () -> CreativeModeTab.builder()
+            .title(Component.translatable("itemGroup.honkai_star_rail"))
+            .icon(() -> ModItems.MUSIC_DISC_DISK.get().getDefaultInstance())
+            .displayItems(((parameters, output) -> {
+                // Honkai Star Rail
+                output.accept(ModItems.HONKAI_STAR_RAIL_ICON.get());
+                output.accept(ModBlocks.HONKAI_STAR_RAIL_ICON_BLOCK.get());
+
+                output.accept(ModItems.MUSIC_DISC_DISK.get());
+
+                output.accept(ModItems.MUSIC_DISC_WHITE_NIGHT_ZH.get());
+                output.accept(ModItems.MUSIC_DISC_WHITE_NIGHT_EN.get());
+                output.accept(ModItems.MUSIC_DISC_WHITE_NIGHT_JA.get());
+                output.accept(ModItems.MUSIC_DISC_WHITE_NIGHT_KO.get());
+            }))
+            .build());
+
+    public static DeferredHolder<CreativeModeTab, CreativeModeTab> ZENLESS_ZONE_ZERO_TAB = CREATIVE_MODE_TABS.register("zenless_zone_zero", () -> CreativeModeTab.builder()
+            .title(Component.translatable("itemGroup.zenless_zone_zero"))
+            .icon(() -> ModItems.RANDOM_PLAY.get().getDefaultInstance())
+            .displayItems(((parameters, output) -> {
+                // Honkai Star Rail
+                output.accept(ModItems.ZENLESS_ZONE_ZERO_ICON.get());
+                output.accept(ModBlocks.ZENLESS_ZONE_ZERO_ICON_BLOCK.get());
+
+                output.accept(ModItems.RANDOM_PLAY.get());
+
+                output.accept(ModItems.MUSIC_DISC_COME_ALIVE.get());
+            }))
+            .build());
+
     public static void register(IEventBus eventBus) {
         CREATIVE_MODE_TABS.register(eventBus);
         LenceyMod.LOGGER.info("Registering Mod CreativeModeTabs for " + LenceyMod.MOD_ID);

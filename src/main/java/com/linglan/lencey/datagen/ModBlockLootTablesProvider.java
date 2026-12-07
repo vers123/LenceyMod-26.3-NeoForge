@@ -20,6 +20,12 @@ public class ModBlockLootTablesProvider extends BlockLootSubProvider {
 
         // Genshin Impact
         dropSelf(ModBlocks.GENSHIN_IMPACT_ICON_BLOCK.get());
+
+        // Honkai Star Rail
+        dropSelf(ModBlocks.HONKAI_STAR_RAIL_ICON_BLOCK.get());
+
+        // Zenless Zone Zero
+        dropSelf(ModBlocks.ZENLESS_ZONE_ZERO_ICON_BLOCK.get());
     }
 
     @Override

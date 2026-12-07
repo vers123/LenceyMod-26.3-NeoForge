@@ -1,0 +1,27 @@
+{
+  "variants": {
+    "facing=down": {
+      "model": "lencey_mod:block/mihoyo/zzz/icon_block",
+      "x": 90
+    },
+    "facing=up": {
+      "model": "lencey_mod:block/mihoyo/zzz/icon_block",
+      "x": 270
+    },
+    "facing=north": {
+      "model": "lencey_mod:block/mihoyo/zzz/icon_block"
+    },
+    "facing=east": {
+      "model": "lencey_mod:block/mihoyo/zzz/icon_block",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "lencey_mod:block/mihoyo/zzz/icon_block",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "lencey_mod:block/mihoyo/zzz/icon_block",
+      "y": 270
+    }
+  }
+}

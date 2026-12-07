@@ -1,7 +1,6 @@
 package com.linglan.lencey.datagen;
 
 import com.linglan.lencey.LenceyMod;
-import com.linglan.lencey.block.ModBlocks;
 import com.linglan.lencey.item.ModItems;
 import net.minecraft.client.data.models.BlockModelGenerators;
 import net.minecraft.client.data.models.ItemModelGenerators;
@@ -22,11 +21,9 @@ public class ModModelsProvider extends ModelProvider {
     @Override
     protected void registerModels(BlockModelGenerators blockModels, ItemModelGenerators itemModels) {
         itemModels.generateFlatItem(ModItems.LENCEY.get(), ModelTemplates.FLAT_ITEM);
-        blockModels.createTrivialCube(ModBlocks.LENCEY_BLOCK.get());
 
         // Genshin Impact
         itemModels.generateFlatItem(ModItems.GENSHIN_IMPACT_ICON.get(), ModelTemplates.FLAT_ITEM);
-        blockModels.createTrivialCube(ModBlocks.GENSHIN_IMPACT_ICON_BLOCK.get());
 
         itemModels.generateFlatItem(ModItems.MUSIC_DISC_RADIANT_SPINCRYSTAL.get(), ModelTemplates.FLAT_ITEM);
 
@@ -48,6 +45,24 @@ public class ModModelsProvider extends ModelProvider {
         itemModels.generateFlatItem(ModItems.MUSIC_DISC_A_LETTER_FROM_THE_WIND_EN.get(), ModelTemplates.FLAT_ITEM);
         itemModels.generateFlatItem(ModItems.MUSIC_DISC_A_LETTER_FROM_THE_WIND_JA.get(), ModelTemplates.FLAT_ITEM);
         itemModels.generateFlatItem(ModItems.MUSIC_DISC_A_LETTER_FROM_THE_WIND_KO.get(), ModelTemplates.FLAT_ITEM);
+
+        // Honkai Star Rail
+        itemModels.generateFlatItem(ModItems.HONKAI_STAR_RAIL_ICON.get(), ModelTemplates.FLAT_ITEM);
+
+        itemModels.generateFlatItem(ModItems.MUSIC_DISC_DISK.get(), ModelTemplates.FLAT_ITEM);
+
+        // 2nd Anniversary Theme Song
+        itemModels.generateFlatItem(ModItems.MUSIC_DISC_WHITE_NIGHT_ZH.get(), ModelTemplates.FLAT_ITEM);
+        itemModels.generateFlatItem(ModItems.MUSIC_DISC_WHITE_NIGHT_EN.get(), ModelTemplates.FLAT_ITEM);
+        itemModels.generateFlatItem(ModItems.MUSIC_DISC_WHITE_NIGHT_JA.get(), ModelTemplates.FLAT_ITEM);
+        itemModels.generateFlatItem(ModItems.MUSIC_DISC_WHITE_NIGHT_KO.get(), ModelTemplates.FLAT_ITEM);
+
+        // Zenless Zone Zero
+        itemModels.generateFlatItem(ModItems.ZENLESS_ZONE_ZERO_ICON.get(), ModelTemplates.FLAT_ITEM);
+
+        itemModels.generateFlatItem(ModItems.RANDOM_PLAY.get(), ModelTemplates.FLAT_ITEM);
+
+        itemModels.generateFlatItem(ModItems.MUSIC_DISC_COME_ALIVE.get(), ModelTemplates.FLAT_ITEM);
     }
 
     @Override
@@ -57,6 +72,6 @@ public class ModModelsProvider extends ModelProvider {
 
     @Override
     protected Stream<? extends Holder<Block>> getKnownBlocks() {
-        return ModBlocks.BLOCKS.getEntries().stream();
+        return Stream.empty();
     }
 }

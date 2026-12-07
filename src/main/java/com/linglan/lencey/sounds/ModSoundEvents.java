@@ -31,6 +31,15 @@ public class ModSoundEvents {
     public static final Holder<SoundEvent> MUSIC_DISC_A_LETTER_FROM_THE_WIND_JA = register("music_disc.a_letter_from_the_wind_ja");
     public static final Holder<SoundEvent> MUSIC_DISC_A_LETTER_FROM_THE_WIND_KO = register("music_disc.a_letter_from_the_wind_ko");
 
+    // Honkai Star Rail
+    public static final Holder<SoundEvent> MUSIC_DISC_WHITE_NIGHT_ZH = register("music_disc.white_night_zh");
+    public static final Holder<SoundEvent> MUSIC_DISC_WHITE_NIGHT_EN = register("music_disc.white_night_en");
+    public static final Holder<SoundEvent> MUSIC_DISC_WHITE_NIGHT_JA = register("music_disc.white_night_ja");
+    public static final Holder<SoundEvent> MUSIC_DISC_WHITE_NIGHT_KO = register("music_disc.white_night_ko");
+
+    // Zenless Zone Zero
+    public static final Holder<SoundEvent> MUSIC_DISC_COME_ALIVE = register("music_disc.come_alive");
+
     private static Holder<SoundEvent> register(String name) {
         return SOUND_EVENTS.register(name, () -> SoundEvent.createVariableRangeEvent(
                 Identifier.fromNamespaceAndPath(LenceyMod.MOD_ID, name)));
