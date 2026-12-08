@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "lencey_mod:item/mihoyo/hsr/music_disc/white_night_ko"
+  }
+}

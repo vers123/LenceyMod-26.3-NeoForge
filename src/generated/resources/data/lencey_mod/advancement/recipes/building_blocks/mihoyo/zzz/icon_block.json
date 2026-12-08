@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_mihoyo/zzz/icon": {
+      "conditions": {
+        "items": [
+          {
+            "items": "lencey_mod:mihoyo/zzz/icon"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipes": "lencey_mod:mihoyo/zzz/icon_block"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_mihoyo/zzz/icon"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "lencey_mod:mihoyo/zzz/icon_block"
+    ]
+  }
+}

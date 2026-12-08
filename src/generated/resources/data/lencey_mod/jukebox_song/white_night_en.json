@@ -1,0 +1,8 @@
+{
+  "comparator_output": 15,
+  "description": {
+    "translate": "jukebox_song.lencey_mod.white_night_en"
+  },
+  "length_in_seconds": 138.0,
+  "sound_event": "lencey_mod:music_disc.white_night_en"
+}
